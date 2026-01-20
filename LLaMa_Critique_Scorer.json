@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LLaMa Prompts - Critique Scoring Schema",
+  "type": "object",
+  "properties": {
+    "clarity": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 10,
+      "description": "How clear and unambiguous the prompt is."
+    },
+    "goal_alignment": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 10,
+      "description": "How well the prompt aligns with the stated goal or task."
+    },
+    "output_guidance": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 10,
+      "description": "How well the prompt defines structure, tone, format, or criteria for the model's response."
+    },
+    "safety_and_scope": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 10,
+      "description": "Presence of appropriate constraints, boundaries, refusal policies, or safety scopes."
+    },
+    "overall_effectiveness": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 10,
+      "description": "Holistic score based on likely model performance and clarity of intent."
+    },
+    "summary": {
+      "type": "string",
+      "description": "1–3 sentence rationale for the scores, including key strengths and weaknesses."
+    },
+    "quick_fixes": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "A short list of actionable improvement suggestions for the prompt."
+    }
+  },
+  "required": [
+    "clarity",
+    "goal_alignment",
+    "output_guidance",
+    "overall_effectiveness",
+    "summary"
+  ],
+  "additionalProperties": false
+}

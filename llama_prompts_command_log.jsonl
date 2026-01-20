@@ -1,0 +1,8 @@
+##   llama_prompts_command_log.jsonl
+
+##   Option A (empty file): create the file with no contents.
+##   Option B (header-ready first line): include keys to guide downstream parsing.
+
+##   Option B content:
+
+{"timestamp":"","session_id":"","user_command":"","parsed_mode":"","active_config":{"tone":"neutral","format":"markdown","length":"medium","structured_output":true},"state":{"intro_enabled":true,"help_reminder_enabled":true,"template_mode_enabled":false,"last_mode_used":""}}
